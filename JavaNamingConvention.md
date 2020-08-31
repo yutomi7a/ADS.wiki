@@ -150,3 +150,7 @@ float myWidth;
 -   クラスの命名（5.2.2節 [クラス名](#s5-2-2-class-names)
     ）の後ろに、大文字Tを付加する。例： `RequestT, FooBarT`
 
+## 参照文献
+
+[Java言語の命名指針](https://qiita.com/rkonno/items/1b30daf83854fecbb814)
+[プログラミングでよく使う英単語のまとめ【随時更新】](https://qiita.com/Ted-HM/items/7dde25dcffae4cdc7923#%E6%B1%82%E3%82%81%E3%82%8B%E3%81%AA%E5%91%BD%E3%81%98%E3%82%88tda-tell-dont-ask)
