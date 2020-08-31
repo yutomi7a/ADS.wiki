@@ -6,7 +6,7 @@ Javaの命名規則(九州テクノカレッジ版)
 [Google](https://kazurof.github.io/GoogleJavaStyle-ja)や[Sun](http://web.archive.org/web/20080206164957/http://www.tcct.zaq.ne.jp/ayato/programming/java/codeconv_jp/index.html)などが提案した規則を参考にしています。命名規則は企業や開発チームごとに異なる場合があるので、なるべくその場その場でそれらに従うようにしましょう。
 ## 1 すべての識別子への共通ルール 
 
-**半角英数字(ASCII文字か数字)のみ**を使います。また後述するいくつかの場合ではアンダースコアも使います。多くの場合、英単語またはその組み合わせを、大文字キャメルケース(UpperCamelCase)、小文字キャメルケース(lowerCamelCase)、ないし全て小文字で書くことになります。
+**半角英数字(ASCII文字か数字)のみ**を使います。また後述するいくつかの場合ではアンダースコアも使います。多くの場合、英単語またはその組み合わせを、以下で解説する**大文字キャメルケース**(UpperCamelCase)、最初の文字だけを小文字にする**小文字キャメルケース**(lowerCamelCase)、ないし全て小文字で書くことになります。
 
 <!-- 本命名規則では、 `name_` 、 `mName` 、 `s_name` や `kName`
 といったような特別な接尾辞や接頭辞は**使いません**。 -->
