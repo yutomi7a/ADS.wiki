@@ -1,1 +1,1 @@
-[Javaの命名規則](https://github.com/yutomi7a/ADS/wiki/Java%E3%81%AE%E5%91%BD%E5%90%8D%E8%A6%8F%E5%89%87)
+[Javaの命名規則](https://github.com/yutomi7a/ADS/wiki/JavaNamingConvention)
