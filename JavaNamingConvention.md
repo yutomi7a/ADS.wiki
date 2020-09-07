@@ -70,11 +70,13 @@ class ImageSprite;
 `ImmutableList` です。冠詞はつけません。しかし、場合によっては形容詞や形容詞句になります。（例えば、 `Readable` です。）クラス名は、シンプルで記述しやすいものにするように心掛けます。
 
 インターフェースもクラスと同様に命名します。インターフェース名もたいていは名詞か名詞句です。（例えば `List` です。）
+インターフェースであることを明示するため、小文字のiを接頭辞にしても構いません。（例えば `iList` です。）
 
 例:
 ```Java
 interface RasterDelegate;
 interface Storing; 
+interface iFlying; 
 ```
 
 ### 2.3 メソッド名
