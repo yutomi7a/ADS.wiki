@@ -157,3 +157,5 @@ float myWidth;
 [Java言語の命名指針](https://qiita.com/rkonno/items/1b30daf83854fecbb814)
 
 [プログラミングでよく使う英単語のまとめ【随時更新】](https://qiita.com/Ted-HM/items/7dde25dcffae4cdc7923)
+
+[人生いろいろ、インターフェイス命名規則いろいろ](https://qiita.com/suin/items/00656d9dbd2f26dd8b91)
